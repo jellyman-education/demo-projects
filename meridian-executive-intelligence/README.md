@@ -2,10 +2,17 @@
 
 A standalone, stakeholder-oriented HTML analytics dashboard for a fictional AI software business. All data is synthetic and illustrative.
 
+## Visual editions
+
+- **Classic:** [`index.html`](index.html) — light executive design.
+- **Meridian Next:** [`next.html`](next.html) — dark, high-contrast design with electric lime, violet and cyan accents, refreshed typography and chart styling for a younger audience.
+
+Both editions contain the same embedded synthetic data and the same nine reporting pages and interactions. The original files in `data/` are shared by both editions for inspection.
+
 ## Run locally
 
 1. Download or clone the repository.
-2. Open `index.html` in a modern browser (Chrome or Edge recommended).
+2. Open `index.html` (Classic) or `next.html` (Next) in a modern browser (Chrome or Edge recommended).
 3. Use **Present** for fullscreen, or navigate the nine reporting pages.
 
 No installation, dependencies, server, Tableau license, or network connection is required. The app embeds the data in its HTML, so the separate data files are provided for inspection and further analysis, not loaded at runtime.
@@ -30,4 +37,4 @@ Financial measures and forecasts are fictional; guidance is illustrative. No per
 
 ## Validation
 
-The app's reporting, chart/table controls, scenario presets, goal seek and guided insights were checked programmatically during development. A visual browser check could not be completed in the development environment; review the layout locally before presenting.
+Both editions' reporting, chart/table controls, scenario presets, goal seek and guided insights were checked programmatically during development. A visual browser check could not be completed in the development environment; review the layout locally before presenting.
