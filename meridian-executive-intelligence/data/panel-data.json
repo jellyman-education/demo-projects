@@ -1,0 +1,1898 @@
+[
+  {
+    "name": "Overview",
+    "subtitle": "FY26 outlook \u00b7 actuals through Q3",
+    "kpis": [
+      {
+        "label": "Ending ARR",
+        "value": 40194941.91883748,
+        "display": "$40.2M",
+        "detail": "+79.2% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Net new ARR",
+        "value": 17761125.395861484,
+        "display": "$17.8M",
+        "detail": "+44.4% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "New ARR",
+        "value": 19828237.37837205,
+        "display": "$19.8M",
+        "detail": "+47.9% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Churn",
+        "value": 2067111.9825105676,
+        "display": "$2.1M",
+        "detail": "+85.9% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Revenue",
+        "value": 31014685.7840395,
+        "display": "$31.0M",
+        "detail": "+93.4% vs prior",
+        "kind": "money"
+      }
+    ],
+    "panels": [
+      {
+        "title": "Product portfolio",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Service Assist",
+            "series": "Customer Experience",
+            "value": 3597533.0813
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Customer Experience",
+            "value": 4070228.4578
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Business Operations",
+            "value": 4665892.8252
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Business Operations",
+            "value": 5427471.0316
+          }
+        ],
+        "desc": "Net new ARR by product and family",
+        "format": "money"
+      },
+      {
+        "title": "Growth by product family",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "2024",
+            "series": "Business Operations",
+            "value": 4107241.844
+          },
+          {
+            "label": "2024",
+            "series": "Customer Experience",
+            "value": 3135193.6578
+          },
+          {
+            "label": "2025",
+            "series": "Business Operations",
+            "value": 6999371.6125
+          },
+          {
+            "label": "2025",
+            "series": "Customer Experience",
+            "value": 5296975.7155
+          },
+          {
+            "label": "2026",
+            "series": "Business Operations",
+            "value": 10093363.8568
+          },
+          {
+            "label": "2026",
+            "series": "Customer Experience",
+            "value": 7667761.5391
+          }
+        ],
+        "desc": "FY26 includes forecast",
+        "format": "money"
+      }
+    ],
+    "insights": [
+      "Growth is diversified across four products.",
+      "Forecast-quarter conversion and retention drive full-year results."
+    ]
+  },
+  {
+    "name": "Long-range plan",
+    "subtitle": "Actuals, outlook and plan to FY30",
+    "kpis": [
+      {
+        "label": "FY30 ARR",
+        "value": 168916998.79235235,
+        "display": "$168.9M",
+        "detail": "+33.3% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "ARR CAGR",
+        "value": 0.4317773498757682,
+        "display": "43.2%",
+        "detail": "",
+        "kind": "pct"
+      },
+      {
+        "label": "FY30 new ARR",
+        "value": 50082193.2295221,
+        "display": "$50.1M",
+        "detail": "",
+        "kind": "money"
+      },
+      {
+        "label": "FY30 revenue",
+        "value": 147120199.77461782,
+        "display": "$147.1M",
+        "detail": "",
+        "kind": "money"
+      },
+      {
+        "label": "FY30 AE capacity",
+        "value": 48.986363472067275,
+        "display": "49",
+        "detail": "",
+        "kind": "count"
+      }
+    ],
+    "panels": [
+      {
+        "title": "ARR trajectory",
+        "kind": "line",
+        "records": [
+          {
+            "label": "2023",
+            "series": "Ending ARR",
+            "value": 2895033.6931
+          },
+          {
+            "label": "2024",
+            "series": "Ending ARR",
+            "value": 10137469.1949
+          },
+          {
+            "label": "2025",
+            "series": "Ending ARR",
+            "value": 22433816.523
+          },
+          {
+            "label": "2026",
+            "series": "Ending ARR",
+            "value": 40194941.9188
+          },
+          {
+            "label": "2027",
+            "series": "Ending ARR",
+            "value": 63096570.4872
+          },
+          {
+            "label": "2028",
+            "series": "Ending ARR",
+            "value": 91291800.781
+          },
+          {
+            "label": "2029",
+            "series": "Ending ARR",
+            "value": 126757820.15
+          },
+          {
+            "label": "2030",
+            "series": "Ending ARR",
+            "value": 168916998.7924
+          }
+        ],
+        "desc": "FY23\u201325 actual; FY26 outlook; FY27\u201330 plan",
+        "format": "money"
+      },
+      {
+        "title": "Indexed performance",
+        "kind": "line",
+        "records": [
+          {
+            "label": "2023",
+            "series": "ARR",
+            "value": 7.2025
+          },
+          {
+            "label": "2023",
+            "series": "New ARR",
+            "value": 15.0314
+          },
+          {
+            "label": "2023",
+            "series": "Revenue",
+            "value": 4.4386
+          },
+          {
+            "label": "2023",
+            "series": "Pipeline",
+            "value": 14.7504
+          },
+          {
+            "label": "2023",
+            "series": "AE capacity",
+            "value": 15.9767
+          },
+          {
+            "label": "2024",
+            "series": "ARR",
+            "value": 25.2208
+          },
+          {
+            "label": "2024",
+            "series": "New ARR",
+            "value": 38.761
+          },
+          {
+            "label": "2024",
+            "series": "Revenue",
+            "value": 20.6463
+          },
+          {
+            "label": "2024",
+            "series": "Pipeline",
+            "value": 38.1386
+          },
+          {
+            "label": "2024",
+            "series": "AE capacity",
+            "value": 39.3637
+          },
+          {
+            "label": "2025",
+            "series": "ARR",
+            "value": 55.8125
+          },
+          {
+            "label": "2025",
+            "series": "New ARR",
+            "value": 67.6208
+          },
+          {
+            "label": "2025",
+            "series": "Revenue",
+            "value": 51.7064
+          },
+          {
+            "label": "2025",
+            "series": "Pipeline",
+            "value": 68.4576
+          },
+          {
+            "label": "2025",
+            "series": "AE capacity",
+            "value": 69.9632
+          },
+          {
+            "label": "2026",
+            "series": "ARR",
+            "value": 100.0
+          },
+          {
+            "label": "2026",
+            "series": "New ARR",
+            "value": 100.0
+          },
+          {
+            "label": "2026",
+            "series": "Revenue",
+            "value": 100.0
+          },
+          {
+            "label": "2026",
+            "series": "Pipeline",
+            "value": 100.0
+          },
+          {
+            "label": "2026",
+            "series": "AE capacity",
+            "value": 100.0
+          },
+          {
+            "label": "2027",
+            "series": "ARR",
+            "value": 156.9764
+          },
+          {
+            "label": "2027",
+            "series": "New ARR",
+            "value": 131.8811
+          },
+          {
+            "label": "2027",
+            "series": "Revenue",
+            "value": 165.2103
+          },
+          {
+            "label": "2027",
+            "series": "Pipeline",
+            "value": 130.9738
+          },
+          {
+            "label": "2027",
+            "series": "AE capacity",
+            "value": 134.0775
+          },
+          {
+            "label": "2028",
+            "series": "ARR",
+            "value": 227.1226
+          },
+          {
+            "label": "2028",
+            "series": "New ARR",
+            "value": 165.3061
+          },
+          {
+            "label": "2028",
+            "series": "Revenue",
+            "value": 246.5353
+          },
+          {
+            "label": "2028",
+            "series": "Pipeline",
+            "value": 166.4584
+          },
+          {
+            "label": "2028",
+            "series": "AE capacity",
+            "value": 175.8769
+          },
+          {
+            "label": "2029",
+            "series": "ARR",
+            "value": 315.3576
+          },
+          {
+            "label": "2029",
+            "series": "New ARR",
+            "value": 209.9716
+          },
+          {
+            "label": "2029",
+            "series": "Revenue",
+            "value": 349.0297
+          },
+          {
+            "label": "2029",
+            "series": "Pipeline",
+            "value": 213.4866
+          },
+          {
+            "label": "2029",
+            "series": "AE capacity",
+            "value": 213.2342
+          },
+          {
+            "label": "2030",
+            "series": "ARR",
+            "value": 420.2444
+          },
+          {
+            "label": "2030",
+            "series": "New ARR",
+            "value": 252.5802
+          },
+          {
+            "label": "2030",
+            "series": "Revenue",
+            "value": 474.3566
+          },
+          {
+            "label": "2030",
+            "series": "Pipeline",
+            "value": 256.2115
+          },
+          {
+            "label": "2030",
+            "series": "AE capacity",
+            "value": 250.5449
+          }
+        ],
+        "desc": "FY26 = 100",
+        "format": "count"
+      },
+      {
+        "title": "New ARR and retention",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "2023",
+            "series": "New ARR",
+            "value": 2980471.5458
+          },
+          {
+            "label": "2023",
+            "series": "Churn",
+            "value": -85437.8528
+          },
+          {
+            "label": "2023",
+            "series": "Net new",
+            "value": 2895033.6931
+          },
+          {
+            "label": "2024",
+            "series": "New ARR",
+            "value": 7685632.426
+          },
+          {
+            "label": "2024",
+            "series": "Churn",
+            "value": -443196.9242
+          },
+          {
+            "label": "2024",
+            "series": "Net new",
+            "value": 7242435.5018
+          },
+          {
+            "label": "2025",
+            "series": "New ARR",
+            "value": 13408006.5692
+          },
+          {
+            "label": "2025",
+            "series": "Churn",
+            "value": -1111659.2411
+          },
+          {
+            "label": "2025",
+            "series": "Net new",
+            "value": 12296347.3281
+          },
+          {
+            "label": "2026",
+            "series": "New ARR",
+            "value": 19828237.3784
+          },
+          {
+            "label": "2026",
+            "series": "Churn",
+            "value": -2067111.9825
+          },
+          {
+            "label": "2026",
+            "series": "Net new",
+            "value": 17761125.3959
+          },
+          {
+            "label": "2027",
+            "series": "New ARR",
+            "value": 26149698.5758
+          },
+          {
+            "label": "2027",
+            "series": "Churn",
+            "value": -3248070.0075
+          },
+          {
+            "label": "2027",
+            "series": "Net new",
+            "value": 22901628.5684
+          },
+          {
+            "label": "2028",
+            "series": "New ARR",
+            "value": 32777293.3504
+          },
+          {
+            "label": "2028",
+            "series": "Churn",
+            "value": -4582063.0565
+          },
+          {
+            "label": "2028",
+            "series": "Net new",
+            "value": 28195230.2938
+          },
+          {
+            "label": "2029",
+            "series": "New ARR",
+            "value": 41633662.7958
+          },
+          {
+            "label": "2029",
+            "series": "Churn",
+            "value": -6167643.4267
+          },
+          {
+            "label": "2029",
+            "series": "Net new",
+            "value": 35466019.369
+          },
+          {
+            "label": "2030",
+            "series": "New ARR",
+            "value": 50082193.2295
+          },
+          {
+            "label": "2030",
+            "series": "Churn",
+            "value": -7923014.5872
+          },
+          {
+            "label": "2030",
+            "series": "Net new",
+            "value": 42159178.6423
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "Sales capacity",
+        "kind": "line",
+        "records": [
+          {
+            "label": "2023",
+            "series": "AEs",
+            "value": 3.1238
+          },
+          {
+            "label": "2024",
+            "series": "AEs",
+            "value": 7.6964
+          },
+          {
+            "label": "2025",
+            "series": "AEs",
+            "value": 13.6792
+          },
+          {
+            "label": "2026",
+            "series": "AEs",
+            "value": 19.5519
+          },
+          {
+            "label": "2027",
+            "series": "AEs",
+            "value": 26.2147
+          },
+          {
+            "label": "2028",
+            "series": "AEs",
+            "value": 34.3873
+          },
+          {
+            "label": "2029",
+            "series": "AEs",
+            "value": 41.6914
+          },
+          {
+            "label": "2030",
+            "series": "AEs",
+            "value": 48.9864
+          }
+        ],
+        "desc": "",
+        "format": "count"
+      },
+      {
+        "title": "Sales productivity",
+        "kind": "line",
+        "records": [
+          {
+            "label": "2023",
+            "series": "New ARR per AE",
+            "value": 954129.5216
+          },
+          {
+            "label": "2024",
+            "series": "New ARR per AE",
+            "value": 998605.7816
+          },
+          {
+            "label": "2025",
+            "series": "New ARR per AE",
+            "value": 980177.2232
+          },
+          {
+            "label": "2026",
+            "series": "New ARR per AE",
+            "value": 1014131.7977
+          },
+          {
+            "label": "2027",
+            "series": "New ARR per AE",
+            "value": 997518.8956
+          },
+          {
+            "label": "2028",
+            "series": "New ARR per AE",
+            "value": 953179.4153
+          },
+          {
+            "label": "2029",
+            "series": "New ARR per AE",
+            "value": 998615.129
+          },
+          {
+            "label": "2030",
+            "series": "New ARR per AE",
+            "value": 1022370.0981
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      }
+    ],
+    "insights": [
+      "Capacity and productivity jointly influence the long-range plan."
+    ]
+  },
+  {
+    "name": "Annual outlook",
+    "subtitle": "FY26 actuals plus Q4 estimate",
+    "kpis": [
+      {
+        "label": "Net new ARR",
+        "value": 17761125.395861484,
+        "display": "$17.8M",
+        "detail": "+44.4% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "New ARR",
+        "value": 19828237.37837205,
+        "display": "$19.8M",
+        "detail": "+47.9% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Churn",
+        "value": 2067111.9825105676,
+        "display": "$2.1M",
+        "detail": "+85.9% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Ending ARR",
+        "value": 40194941.91883748,
+        "display": "$40.2M",
+        "detail": "+79.2% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Revenue",
+        "value": 31014685.7840395,
+        "display": "$31.0M",
+        "detail": "+93.4% vs prior",
+        "kind": "money"
+      }
+    ],
+    "panels": [
+      {
+        "title": "Year-over-year growth bridge",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Service Assist",
+            "series": "Change in net new ARR",
+            "value": 1139359.7271
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Change in net new ARR",
+            "value": 1231426.0964
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Change in net new ARR",
+            "value": 1353426.4822
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Change in net new ARR",
+            "value": 1740565.762
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "Quarterly performance",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "2026 Q1",
+            "series": "New ARR",
+            "value": 4491129.4384
+          },
+          {
+            "label": "2026 Q2",
+            "series": "New ARR",
+            "value": 4710983.3269
+          },
+          {
+            "label": "2026 Q3",
+            "series": "New ARR",
+            "value": 5249342.925
+          },
+          {
+            "label": "2026 Q4",
+            "series": "New ARR",
+            "value": 5376781.688
+          },
+          {
+            "label": "2026 Q1",
+            "series": "Churn",
+            "value": 407321.0153
+          },
+          {
+            "label": "2026 Q2",
+            "series": "Churn",
+            "value": 467822.2834
+          },
+          {
+            "label": "2026 Q3",
+            "series": "Churn",
+            "value": 544175.9351
+          },
+          {
+            "label": "2026 Q4",
+            "series": "Churn",
+            "value": 647792.7487
+          },
+          {
+            "label": "2026 Q1",
+            "series": "Net new ARR",
+            "value": 4083808.4231
+          },
+          {
+            "label": "2026 Q2",
+            "series": "Net new ARR",
+            "value": 4243161.0436
+          },
+          {
+            "label": "2026 Q3",
+            "series": "Net new ARR",
+            "value": 4705166.9899
+          },
+          {
+            "label": "2026 Q4",
+            "series": "Net new ARR",
+            "value": 4728988.9393
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      }
+    ],
+    "insights": [
+      "The final quarter is an estimate, not actual revenue."
+    ]
+  },
+  {
+    "name": "Quarter review",
+    "subtitle": "Q3 FY26 vs Q3 FY25",
+    "kpis": [
+      {
+        "label": "AE capacity",
+        "value": 19.088519727338348,
+        "display": "19",
+        "detail": "+50.0% vs prior",
+        "kind": "count"
+      },
+      {
+        "label": "SE capacity",
+        "value": 7.719621948555949,
+        "display": "8",
+        "detail": "+50.0% vs prior",
+        "kind": "count"
+      },
+      {
+        "label": "New ARR",
+        "value": 5249342.925018046,
+        "display": "$5.2M",
+        "detail": "+50.0% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Ending ARR",
+        "value": 35465952.97953057,
+        "display": "$35.5M",
+        "detail": "+86.3% vs prior",
+        "kind": "money"
+      }
+    ],
+    "panels": [
+      {
+        "title": "Product YoY scorecard",
+        "kind": "heat",
+        "records": [
+          {
+            "label": "Service Assist",
+            "series": "New ARR",
+            "value": 52.6325
+          },
+          {
+            "label": "Service Assist",
+            "series": "Net new",
+            "value": 51.2448
+          },
+          {
+            "label": "Service Assist",
+            "series": "Ending ARR",
+            "value": 88.1456
+          },
+          {
+            "label": "Service Assist",
+            "series": "Churn",
+            "value": 66.8337
+          },
+          {
+            "label": "Service Assist",
+            "series": "Pipeline",
+            "value": 56.3423
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "New ARR",
+            "value": 49.9391
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Net new",
+            "value": 47.9443
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Ending ARR",
+            "value": 84.6304
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Churn",
+            "value": 69.71
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Pipeline",
+            "value": 51.3235
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "New ARR",
+            "value": 37.546
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Net new",
+            "value": 33.8951
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Ending ARR",
+            "value": 83.3106
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Churn",
+            "value": 75.1464
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Pipeline",
+            "value": 37.4863
+          },
+          {
+            "label": "Insight Engine",
+            "series": "New ARR",
+            "value": 59.7339
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Net new",
+            "value": 57.7744
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Ending ARR",
+            "value": 89.1941
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Churn",
+            "value": 79.7078
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Pipeline",
+            "value": 61.7936
+          }
+        ],
+        "desc": "YoY %",
+        "format": "count"
+      },
+      {
+        "title": "Product comparison",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Service Assist",
+            "series": "FY25",
+            "value": 694308.1402
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "FY25",
+            "value": 775559.5838
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "FY25",
+            "value": 967574.0038
+          },
+          {
+            "label": "Insight Engine",
+            "series": "FY25",
+            "value": 1061688.5373
+          },
+          {
+            "label": "Service Assist",
+            "series": "FY26",
+            "value": 1059740.2189
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "FY26",
+            "value": 1162867.0413
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "FY26",
+            "value": 1330859.1073
+          },
+          {
+            "label": "Insight Engine",
+            "series": "FY26",
+            "value": 1695876.5575
+          }
+        ],
+        "desc": "Select series for prior/current comparison",
+        "format": "money"
+      }
+    ],
+    "insights": [
+      "Compare product momentum and distinguish higher churn from favourable growth."
+    ]
+  },
+  {
+    "name": "Q4 forecast",
+    "subtitle": "Pipeline coverage and cumulative growth",
+    "kpis": [
+      {
+        "label": "Net new forecast",
+        "value": 4728988.939306911,
+        "display": "$4.7M",
+        "detail": "+39.1% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "New ARR forecast",
+        "value": 5376781.688029036,
+        "display": "$5.4M",
+        "detail": "+42.9% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Churn forecast",
+        "value": 647792.7487221248,
+        "display": "$648K",
+        "detail": "+79.5% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Coverage",
+        "value": 3.483822727911315,
+        "display": "3.5\u00d7",
+        "detail": "",
+        "kind": "ratio"
+      }
+    ],
+    "panels": [
+      {
+        "title": "Cumulative net new ARR",
+        "kind": "line",
+        "records": [
+          {
+            "label": "Q1",
+            "series": "2025",
+            "value": 2843034.9375
+          },
+          {
+            "label": "Q2",
+            "series": "2025",
+            "value": 5709726.2698
+          },
+          {
+            "label": "Q3",
+            "series": "2025",
+            "value": 8895489.2873
+          },
+          {
+            "label": "Q4",
+            "series": "2025",
+            "value": 12296347.3281
+          },
+          {
+            "label": "Q1",
+            "series": "2026",
+            "value": 4083808.4231
+          },
+          {
+            "label": "Q2",
+            "series": "2026",
+            "value": 8326969.4667
+          },
+          {
+            "label": "Q3",
+            "series": "2026",
+            "value": 13032136.4566
+          },
+          {
+            "label": "Q4",
+            "series": "2026",
+            "value": 17761125.3959
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "Coverage by product",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Service Assist",
+            "series": "Historical",
+            "value": 3.9359
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Historical",
+            "value": 3.68
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Historical",
+            "value": 3.6223
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Historical",
+            "value": 3.6227
+          },
+          {
+            "label": "Service Assist",
+            "series": "Forecast",
+            "value": 3.5927
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Forecast",
+            "value": 3.2529
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Forecast",
+            "value": 3.6221
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Forecast",
+            "value": 3.4657
+          }
+        ],
+        "desc": "",
+        "format": "ratio"
+      }
+    ],
+    "insights": [
+      "Coverage is open pipeline divided by forecast new ARR."
+    ]
+  },
+  {
+    "name": "Markets",
+    "subtitle": "Q3 FY26 regional and segment performance",
+    "kpis": [
+      {
+        "label": "North America",
+        "value": 1888091.1447293297,
+        "display": "$1.9M",
+        "detail": "+48.4% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Europe",
+        "value": 1323554.3155535804,
+        "display": "$1.3M",
+        "detail": "+54.6% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Asia Pacific",
+        "value": 929522.3667310971,
+        "display": "$930K",
+        "detail": "+36.1% vs prior",
+        "kind": "money"
+      },
+      {
+        "label": "Latin America",
+        "value": 563999.1628580885,
+        "display": "$564K",
+        "detail": "+50.8% vs prior",
+        "kind": "money"
+      }
+    ],
+    "panels": [
+      {
+        "title": "Regional comparison",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "North America",
+            "series": "FY25",
+            "value": 1272646.9225
+          },
+          {
+            "label": "Europe",
+            "series": "FY25",
+            "value": 856226.4129
+          },
+          {
+            "label": "Asia Pacific",
+            "series": "FY25",
+            "value": 682951.7906
+          },
+          {
+            "label": "Latin America",
+            "series": "FY25",
+            "value": 373937.8914
+          },
+          {
+            "label": "North America",
+            "series": "FY26",
+            "value": 1888091.1447
+          },
+          {
+            "label": "Europe",
+            "series": "FY26",
+            "value": 1323554.3156
+          },
+          {
+            "label": "Asia Pacific",
+            "series": "FY26",
+            "value": 929522.3667
+          },
+          {
+            "label": "Latin America",
+            "series": "FY26",
+            "value": 563999.1629
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "Segment and product growth",
+        "kind": "heat",
+        "records": [
+          {
+            "label": "Enterprise",
+            "series": "Service Assist",
+            "value": 48.2053
+          },
+          {
+            "label": "Enterprise",
+            "series": "Revenue Navigator",
+            "value": 55.0635
+          },
+          {
+            "label": "Enterprise",
+            "series": "Workflow Pilot",
+            "value": 23.6792
+          },
+          {
+            "label": "Enterprise",
+            "series": "Insight Engine",
+            "value": 43.7209
+          },
+          {
+            "label": "Mid-market",
+            "series": "Service Assist",
+            "value": 59.3158
+          },
+          {
+            "label": "Mid-market",
+            "series": "Revenue Navigator",
+            "value": 35.8825
+          },
+          {
+            "label": "Mid-market",
+            "series": "Workflow Pilot",
+            "value": 57.4001
+          },
+          {
+            "label": "Mid-market",
+            "series": "Insight Engine",
+            "value": 90.6742
+          },
+          {
+            "label": "Small business",
+            "series": "Service Assist",
+            "value": 46.6839
+          },
+          {
+            "label": "Small business",
+            "series": "Revenue Navigator",
+            "value": 54.2128
+          },
+          {
+            "label": "Small business",
+            "series": "Workflow Pilot",
+            "value": 24.8895
+          },
+          {
+            "label": "Small business",
+            "series": "Insight Engine",
+            "value": 51.9433
+          }
+        ],
+        "desc": "",
+        "format": "count"
+      },
+      {
+        "title": "Region and product growth",
+        "kind": "heat",
+        "records": [
+          {
+            "label": "North America",
+            "series": "Service Assist",
+            "value": 49.3831
+          },
+          {
+            "label": "North America",
+            "series": "Revenue Navigator",
+            "value": 46.762
+          },
+          {
+            "label": "North America",
+            "series": "Workflow Pilot",
+            "value": 37.3564
+          },
+          {
+            "label": "North America",
+            "series": "Insight Engine",
+            "value": 59.0874
+          },
+          {
+            "label": "Europe",
+            "series": "Service Assist",
+            "value": 68.8042
+          },
+          {
+            "label": "Europe",
+            "series": "Revenue Navigator",
+            "value": 49.114
+          },
+          {
+            "label": "Europe",
+            "series": "Workflow Pilot",
+            "value": 31.279
+          },
+          {
+            "label": "Europe",
+            "series": "Insight Engine",
+            "value": 71.2108
+          },
+          {
+            "label": "Asia Pacific",
+            "series": "Service Assist",
+            "value": 35.7498
+          },
+          {
+            "label": "Asia Pacific",
+            "series": "Revenue Navigator",
+            "value": 29.7097
+          },
+          {
+            "label": "Asia Pacific",
+            "series": "Workflow Pilot",
+            "value": 31.3844
+          },
+          {
+            "label": "Asia Pacific",
+            "series": "Insight Engine",
+            "value": 44.5839
+          },
+          {
+            "label": "Latin America",
+            "series": "Service Assist",
+            "value": 49.6546
+          },
+          {
+            "label": "Latin America",
+            "series": "Revenue Navigator",
+            "value": 83.4457
+          },
+          {
+            "label": "Latin America",
+            "series": "Workflow Pilot",
+            "value": 32.4545
+          },
+          {
+            "label": "Latin America",
+            "series": "Insight Engine",
+            "value": 47.6587
+          }
+        ],
+        "desc": "",
+        "format": "count"
+      }
+    ],
+    "insights": [
+      "Market and product combinations reveal concentration and growth opportunities."
+    ]
+  },
+  {
+    "name": "Accounts",
+    "subtitle": "Customer portfolio at close of Q3",
+    "kpis": [
+      {
+        "label": "Ending ARR",
+        "value": 35465952.97953057,
+        "display": "$35.5M",
+        "detail": "",
+        "kind": "money"
+      },
+      {
+        "label": "Customers",
+        "value": 180,
+        "display": "180",
+        "detail": "",
+        "kind": "count"
+      },
+      {
+        "label": "Average ARR",
+        "value": 197033.07210850317,
+        "display": "$197K",
+        "detail": "",
+        "kind": "money"
+      },
+      {
+        "label": "Accounts over $1M",
+        "value": 2,
+        "display": "2",
+        "detail": "",
+        "kind": "count"
+      }
+    ],
+    "panels": [
+      {
+        "title": "ARR by product",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Insight Engine",
+            "series": "Amount",
+            "value": 5237307.783
+          },
+          {
+            "label": "Service Assist",
+            "series": "Amount",
+            "value": 11340029.1309
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Amount",
+            "value": 10743417.3951
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Amount",
+            "value": 8145198.6706
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "ARR by segment",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Enterprise",
+            "series": "Amount",
+            "value": 26139423.2051
+          },
+          {
+            "label": "Mid-market",
+            "series": "Amount",
+            "value": 7228591.4772
+          },
+          {
+            "label": "Small business",
+            "series": "Amount",
+            "value": 2097938.2972
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "ARR by region",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Europe",
+            "series": "Amount",
+            "value": 7200502.9185
+          },
+          {
+            "label": "Asia Pacific",
+            "series": "Amount",
+            "value": 13788202.6364
+          },
+          {
+            "label": "Latin America",
+            "series": "Amount",
+            "value": 9688723.8263
+          },
+          {
+            "label": "North America",
+            "series": "Amount",
+            "value": 4788523.5983
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "Account concentration",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Under $250k",
+            "series": "ARR share",
+            "value": 32.6182
+          },
+          {
+            "label": "Under $250k",
+            "series": "Account share",
+            "value": 74.4444
+          },
+          {
+            "label": "$250k\u20131M",
+            "series": "ARR share",
+            "value": 60.5104
+          },
+          {
+            "label": "$250k\u20131M",
+            "series": "Account share",
+            "value": 24.4444
+          },
+          {
+            "label": "Over $1M",
+            "series": "ARR share",
+            "value": 6.8714
+          },
+          {
+            "label": "Over $1M",
+            "series": "Account share",
+            "value": 1.1111
+          }
+        ],
+        "desc": "",
+        "format": "count"
+      },
+      {
+        "title": "Ten largest customers",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Ever Networks 068",
+            "series": "Revenue Navigator",
+            "value": 1383258.1814
+          },
+          {
+            "label": "Aster Networks 002",
+            "series": "Service Assist",
+            "value": 1053752.3634
+          },
+          {
+            "label": "Aster Ventures 123",
+            "series": "Service Assist",
+            "value": 956873.3362
+          },
+          {
+            "label": "Drift Systems 041",
+            "series": "Service Assist",
+            "value": 930300.7012
+          },
+          {
+            "label": "Ever Labs 167",
+            "series": "Insight Engine",
+            "value": 764384.1462
+          },
+          {
+            "label": "Iris Ventures 118",
+            "series": "Workflow Pilot",
+            "value": 754989.3265
+          },
+          {
+            "label": "Juniper Labs 086",
+            "series": "Workflow Pilot",
+            "value": 751900.9256
+          },
+          {
+            "label": "Harbor Works 008",
+            "series": "Revenue Navigator",
+            "value": 745162.2427
+          },
+          {
+            "label": "Aster Works 106",
+            "series": "Service Assist",
+            "value": 730597.9858
+          },
+          {
+            "label": "Ever Group 145",
+            "series": "Revenue Navigator",
+            "value": 707310.9983
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      }
+    ],
+    "insights": [
+      "Monitor concentration and product attachment among large accounts."
+    ]
+  },
+  {
+    "name": "Product usage",
+    "subtitle": "Adoption and activation as of Q3",
+    "kpis": [
+      {
+        "label": "Weekly active agents",
+        "value": 103864,
+        "display": "103,864",
+        "detail": "+97.6% vs prior",
+        "kind": "count"
+      },
+      {
+        "label": "Licensed seats",
+        "value": 168884,
+        "display": "168,884",
+        "detail": "+86.3% vs prior",
+        "kind": "count"
+      },
+      {
+        "label": "Activation",
+        "value": 0.6150020132161721,
+        "display": "61.5%",
+        "detail": "",
+        "kind": "pct"
+      },
+      {
+        "label": "Adoption score",
+        "value": 58.29661746860957,
+        "display": "58",
+        "detail": "",
+        "kind": "count"
+      }
+    ],
+    "panels": [
+      {
+        "title": "Customer activation funnel",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Licensed",
+            "series": "Accounts",
+            "value": 180
+          },
+          {
+            "label": "Deployed",
+            "series": "Accounts",
+            "value": 154
+          },
+          {
+            "label": "Engaged",
+            "series": "Accounts",
+            "value": 112
+          },
+          {
+            "label": "Expansion ready",
+            "series": "Accounts",
+            "value": 68
+          }
+        ],
+        "desc": "",
+        "format": "count"
+      },
+      {
+        "title": "Seats by product",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Service Assist",
+            "series": "Licensed",
+            "value": 33690.0
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Licensed",
+            "value": 38924.0
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Licensed",
+            "value": 44777.0
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Licensed",
+            "value": 51493.0
+          },
+          {
+            "label": "Service Assist",
+            "series": "Active",
+            "value": 20720.0
+          },
+          {
+            "label": "Revenue Navigator",
+            "series": "Active",
+            "value": 23939.0
+          },
+          {
+            "label": "Workflow Pilot",
+            "series": "Active",
+            "value": 27539.0
+          },
+          {
+            "label": "Insight Engine",
+            "series": "Active",
+            "value": 31666.0
+          }
+        ],
+        "desc": "",
+        "format": "count"
+      },
+      {
+        "title": "Segment health",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Enterprise",
+            "series": "Q2",
+            "value": 63.2165
+          },
+          {
+            "label": "Enterprise",
+            "series": "Q3",
+            "value": 60.2297
+          },
+          {
+            "label": "Mid-market",
+            "series": "Q2",
+            "value": 57.098
+          },
+          {
+            "label": "Mid-market",
+            "series": "Q3",
+            "value": 57.6844
+          },
+          {
+            "label": "Small business",
+            "series": "Q2",
+            "value": 52.476
+          },
+          {
+            "label": "Small business",
+            "series": "Q3",
+            "value": 53.225
+          }
+        ],
+        "desc": "",
+        "format": "count"
+      }
+    ],
+    "insights": [
+      "Activation is active seats divided by licensed seats."
+    ]
+  },
+  {
+    "name": "Strategic deals",
+    "subtitle": "Twelve open opportunities in the forecast quarter",
+    "kpis": [
+      {
+        "label": "Open deal value",
+        "value": 14530369.73036104,
+        "display": "$14.5M",
+        "detail": "",
+        "kind": "money"
+      },
+      {
+        "label": "Weighted value",
+        "value": 4857225.495155209,
+        "display": "$4.9M",
+        "detail": "",
+        "kind": "money"
+      },
+      {
+        "label": "Late-stage deals",
+        "value": 3,
+        "display": "3",
+        "detail": "",
+        "kind": "count"
+      },
+      {
+        "label": "Pipeline share",
+        "value": 0.7757078989058701,
+        "display": "77.6%",
+        "detail": "",
+        "kind": "pct"
+      }
+    ],
+    "panels": [
+      {
+        "title": "Open opportunity value",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Quartz opportunity 09",
+            "series": "Workflow Pilot",
+            "value": 1995697.829
+          },
+          {
+            "label": "Nova opportunity 02",
+            "series": "Revenue Navigator",
+            "value": 1901834.7144
+          },
+          {
+            "label": "Nova opportunity 08",
+            "series": "Workflow Pilot",
+            "value": 1777266.1641
+          },
+          {
+            "label": "Orion opportunity 06",
+            "series": "Workflow Pilot",
+            "value": 1664838.7363
+          },
+          {
+            "label": "Nova opportunity 11",
+            "series": "Insight Engine",
+            "value": 1409836.4053
+          },
+          {
+            "label": "Trellis opportunity 04",
+            "series": "Revenue Navigator",
+            "value": 1158480.4755
+          },
+          {
+            "label": "Kite opportunity 07",
+            "series": "Revenue Navigator",
+            "value": 878153.4826
+          },
+          {
+            "label": "Trellis opportunity 01",
+            "series": "Revenue Navigator",
+            "value": 863478.7064
+          },
+          {
+            "label": "Trellis opportunity 10",
+            "series": "Insight Engine",
+            "value": 790712.917
+          },
+          {
+            "label": "Quartz opportunity 03",
+            "series": "Service Assist",
+            "value": 758646.1259
+          },
+          {
+            "label": "Fern opportunity 12",
+            "series": "Service Assist",
+            "value": 723369.103
+          },
+          {
+            "label": "Nova opportunity 05",
+            "series": "Insight Engine",
+            "value": 608055.0709
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      },
+      {
+        "title": "Weighted opportunity value",
+        "kind": "bar",
+        "records": [
+          {
+            "label": "Quartz opportunity 09",
+            "series": "Discovery",
+            "value": 299354.6743
+          },
+          {
+            "label": "Nova opportunity 02",
+            "series": "Evaluation",
+            "value": 665642.15
+          },
+          {
+            "label": "Nova opportunity 08",
+            "series": "Discovery",
+            "value": 266589.9246
+          },
+          {
+            "label": "Orion opportunity 06",
+            "series": "Proposal",
+            "value": 998903.2418
+          },
+          {
+            "label": "Nova opportunity 11",
+            "series": "Evaluation",
+            "value": 493442.7419
+          },
+          {
+            "label": "Trellis opportunity 04",
+            "series": "Discovery",
+            "value": 173772.0713
+          },
+          {
+            "label": "Kite opportunity 07",
+            "series": "Evaluation",
+            "value": 307353.7189
+          },
+          {
+            "label": "Trellis opportunity 01",
+            "series": "Evaluation",
+            "value": 302217.5472
+          },
+          {
+            "label": "Trellis opportunity 10",
+            "series": "Evaluation",
+            "value": 276749.521
+          },
+          {
+            "label": "Quartz opportunity 03",
+            "series": "Proposal",
+            "value": 455187.6755
+          },
+          {
+            "label": "Fern opportunity 12",
+            "series": "Evaluation",
+            "value": 253179.1861
+          },
+          {
+            "label": "Nova opportunity 05",
+            "series": "Proposal",
+            "value": 364833.0425
+          }
+        ],
+        "desc": "",
+        "format": "money"
+      }
+    ],
+    "insights": [
+      "Weighted value = amount \u00d7 stage probability."
+    ]
+  }
+]
